@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: openwrt-24.10
+          ref: openwrt-25.12
 
       - name: Free build space
         run: |
