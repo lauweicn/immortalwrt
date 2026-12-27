@@ -9,7 +9,7 @@ permissions:
 jobs:
   build:
     name: Build NanoPi R5S + VPN suite
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-22.04
     timeout-minutes: 360
 
     steps:
